@@ -36,6 +36,10 @@ const CATS = [
 ];
 
 const LOGOS = {
+  "99": {
+    "name": "99",
+    "url": "assets/logos/99.png"
+  },
   "Abrasel": {
     "name": "Abrasel",
     "url": "assets/logos/abrasel.png"
@@ -43,10 +47,6 @@ const LOGOS = {
   "iFood": {
     "name": "iFood",
     "url": "assets/logos/ifood.png"
-  },
-  "99": {
-    "name": "99",
-    "url": "assets/logos/99.png"
   },
   "99Food": {
     "name": "99Food",
@@ -71,6 +71,30 @@ const LOGOS = {
   "IBGE": {
     "name": "IBGE",
     "url": "https://seeklogo.com/images/I/instituto-brasileiro-de-geografia-e-estatistica-logo-99AA04B8B6-seeklogo.com.png"
+  },
+  "Banco Central": {
+    "name": "Banco Central",
+    "url": "assets/logos/banco-central.webp"
+  },
+  "Ministério da Fazenda": {
+    "name": "Ministério da Fazenda",
+    "url": "assets/logos/fazenda.webp"
+  },
+  "Fundação Ipead": {
+    "name": "Fundação Ipead",
+    "url": "assets/logos/ipead.webp"
+  },
+  "Fecomércio MG": {
+    "name": "Fecomércio MG",
+    "url": "assets/logos/fecomercio-mg.webp"
+  },
+  "Fundação João Pinheiro": {
+    "name": "Fundação João Pinheiro",
+    "url": "assets/logos/fjp.webp"
+  },
+  "Itatiaia": {
+    "name": "Itatiaia",
+    "url": "assets/logos/itatiaia.webp"
   }
 };
 
@@ -871,7 +895,8 @@ const ART = [
       "Medir pedidos e margem da 99Food num período de teste antes de decidir pelo iFood."
     ],
     "img": [
-      "Abrasel"
+      "Abrasel",
+      "Itatiaia"
     ],
     "leadSource": {
       "label": "Segundo a Abrasel (2026),",
@@ -1121,6 +1146,9 @@ const ART = [
         "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/",
         "d": "Selic esperada: 13,75% (2026), 13% (2027), 11% (2028) e 10,5% (2029)."
       }
+    ],
+    "img": [
+      "Banco Central"
     ]
   },
   {
@@ -1145,13 +1173,13 @@ const ART = [
         "items": [
           {
             "l": "Alimentação no domicílio (ingredientes)",
-            "v": 83.0,
+            "v": 83,
             "txt": "5,81%",
             "hl": true
           },
           {
             "l": "Alimentação e bebidas",
-            "v": 78.0,
+            "v": 78,
             "txt": "5,46%"
           },
           {
@@ -1240,6 +1268,9 @@ const ART = [
         "url": "https://diariodocomercio.com.br/financas/previa-inflacao-bh-outubro/",
         "d": "IPCA-15 de outubro: 0,59% na RMBH, segunda maior alta entre 11 regiões."
       }
+    ],
+    "img": [
+      "Fundação Ipead"
     ]
   },
   {
@@ -1337,6 +1368,9 @@ const ART = [
         "url": "https://consumidormoderno.com.br/alivio-endividamento-base-piramide-cnc/",
         "d": "81,6% endividadas e 29,3% com contas em atraso no Brasil."
       }
+    ],
+    "img": [
+      "Fecomércio MG"
     ]
   },
   {
@@ -1360,12 +1394,12 @@ const ART = [
         "items": [
           {
             "l": "Agropecuária",
-            "v": 85.0,
+            "v": 85,
             "txt": "+6,8%"
           },
           {
             "l": "PIB do Brasil",
-            "v": 25.0,
+            "v": 25,
             "txt": "+2,0%",
             "hl": true
           },
@@ -1453,6 +1487,9 @@ const ART = [
         "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/",
         "d": "PIB esperado: 1,70% (2026) e 1% (2027)."
       }
+    ],
+    "img": [
+      "Fundação João Pinheiro"
     ]
   },
   {
@@ -1549,6 +1586,9 @@ const ART = [
         "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/",
         "d": "Projeções de IPCA, Selic, PIB, câmbio e IGP-M para 2026 a 2029."
       }
+    ],
+    "img": [
+      "Banco Central"
     ]
   },
   {
@@ -1637,6 +1677,9 @@ const ART = [
         "url": "https://exame.com/economia/governo-anuncia-salario-minimo-de-r-1-741-para-2027/",
         "d": "Alta de R$ 120 (7,4%), ganho real de 2,3% e regra de cálculo (INPC + PIB de dois anos antes)."
       }
+    ],
+    "img": [
+      "Ministério da Fazenda"
     ]
   }
 ];
