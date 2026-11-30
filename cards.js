@@ -1034,6 +1034,610 @@ const ART = [
         "d": "35% relatam perda de qualidade no pico; 69% não utilizam sistema de planejamento. Amostra não probabilística de 1.710 empresários."
       }
     ]
+  },
+  {
+    "id": "selic-juros",
+    "cat": "economia",
+    "tags": [
+      "economia",
+      "juros",
+      "financeiro",
+      "caixa"
+    ],
+    "icon": "percent",
+    "tint": "a",
+    "src": "Banco Central — Copom e Focus",
+    "title": "Juros altos: o crédito vai continuar caro em 2027",
+    "sub": "o Copom manteve a Selic em 13,75% ao ano em 4 de novembro, interrompendo uma sequência de cinco cortes. Entre junho de 2025 e março de 2026, a taxa ficou em 15%, o maior nível em quase 20 anos.",
+    "viz": [
+      {
+        "type": "bars",
+        "title": "Selic: de onde veio e para onde o mercado espera que vá",
+        "items": [
+          {
+            "l": "Jun/2025 a mar/2026",
+            "v": 93.8,
+            "txt": "15%"
+          },
+          {
+            "l": "Hoje (nov/2026)",
+            "v": 85.9,
+            "txt": "13,75%",
+            "hl": true
+          },
+          {
+            "l": "Fim de 2027 (projeção)",
+            "v": 81.2,
+            "txt": "13%",
+            "gold": true
+          },
+          {
+            "l": "Fim de 2028 (projeção)",
+            "v": 68.8,
+            "txt": "11%",
+            "gold": true
+          },
+          {
+            "l": "Fim de 2029 (projeção)",
+            "v": 65.6,
+            "txt": "10,5%",
+            "gold": true
+          }
+        ],
+        "note": "Projeções: mediana do Boletim Focus de 23/11/2026. Próxima reunião do Copom: 8 e 9 de dezembro."
+      }
+    ],
+    "text": [
+      "o mercado espera que a Selic termine 2027 em 13% e só volte a 11% em 2028. Na semana anterior, a aposta para o fim de 2027 era de 12,75%: a expectativa de juros subiu, não caiu.",
+      "juro alto pesa duas vezes para o restaurante. Encarece qualquer empréstimo, cheque especial ou parcelamento, e faz o dinheiro guardado render mais em aplicações seguras. Depois de meses tirando dinheiro do bolso para pagar aluguel e compras, a regra é não financiar o dia a dia com crédito caro."
+    ],
+    "paragraphSources": [
+      {
+        "label": "De acordo com o Boletim Focus (23/11/2026),",
+        "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/"
+      },
+      {
+        "label": "Na prática,"
+      }
+    ],
+    "recs": [
+      "Evitar cheque especial e rotativo do cartão para cobrir aluguel e compras: são as linhas de crédito mais caras.",
+      "Montar uma pequena reserva de caixa, em aplicação de liquidez diária, para as semanas mais fracas.",
+      "Negociar prazo com fornecedores antes de buscar empréstimo: prazo de pagamento funciona como crédito sem juros.",
+      "Levar a trajetória da Selic para os cenários otimista, realista e pessimista do Estudo Financeiro."
+    ],
+    "leadSource": {
+      "label": "Segundo o Banco Central (nov/2026),",
+      "url": "https://amanha.com.br/economia-negocios/copom-mantem-a-taxa-selic-em-13-75-por-cento-ao-ano"
+    },
+    "fontes": [
+      {
+        "n": "Grupo Amanhã — Copom mantém a Selic em 13,75% ao ano",
+        "url": "https://amanha.com.br/economia-negocios/copom-mantem-a-taxa-selic-em-13-75-por-cento-ao-ano",
+        "d": "Decisão de 04/11/2026; histórico de 15% entre jun/2025 e mar/2026 e cinco cortes desde abril."
+      },
+      {
+        "n": "Exame — Boletim Focus de 23/11/2026",
+        "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/",
+        "d": "Selic esperada: 13,75% (2026), 13% (2027), 11% (2028) e 10,5% (2029)."
+      }
+    ]
+  },
+  {
+    "id": "inflacao-insumos",
+    "cat": "economia",
+    "tags": [
+      "economia",
+      "preco",
+      "custos",
+      "inflacao",
+      "fornecedores"
+    ],
+    "icon": "cart",
+    "tint": "b",
+    "src": "IBGE / Fundação Ipead",
+    "title": "Os ingredientes sobem mais rápido que o prato",
+    "sub": "a inflação oficial acumulou 4,63% em 12 meses até outubro, acima do teto da meta (4,5%). Os alimentos lideraram: a comida comprada no mercado subiu 1,31% só em outubro.",
+    "viz": [
+      {
+        "type": "bars",
+        "title": "Alta de preços acumulada em 2026 (janeiro a outubro)",
+        "items": [
+          {
+            "l": "Alimentação no domicílio (ingredientes)",
+            "v": 83.0,
+            "txt": "5,81%",
+            "hl": true
+          },
+          {
+            "l": "Alimentação e bebidas",
+            "v": 78.0,
+            "txt": "5,46%"
+          },
+          {
+            "l": "Alimentação fora do lar (preço do prato)",
+            "v": 65.3,
+            "txt": "4,57%",
+            "gold": true
+          },
+          {
+            "l": "IPCA geral",
+            "v": 58.6,
+            "txt": "4,10%"
+          }
+        ],
+        "note": "A alimentação no domicílio funciona como termômetro dos insumos do restaurante; a alimentação fora do lar, como termômetro do preço do prato."
+      },
+      {
+        "type": "stats",
+        "title": "Itens da cozinha que mais subiram em outubro",
+        "items": [
+          {
+            "n": "+19,57%",
+            "l": "tomate"
+          },
+          {
+            "n": "+11,29%",
+            "l": "cebola"
+          },
+          {
+            "n": "+4,81%",
+            "l": "arroz"
+          },
+          {
+            "n": "+2,27%",
+            "l": "carnes"
+          }
+        ]
+      }
+    ],
+    "text": [
+      "em Belo Horizonte a inflação acumulou 4,60% em 12 meses até outubro, também acima do teto da meta.",
+      "a Grande BH teve a segunda maior alta do país na prévia da inflação de outubro (0,59%, contra 0,32% na média nacional).",
+      "os ingredientes que a Marilene compra estão subindo mais rápido do que o preço que os restaurantes conseguem cobrar. Com a tabela de preços ainda igual à do ponto antigo, essa diferença sai direto da margem."
+    ],
+    "paragraphSources": [
+      {
+        "label": "De acordo com a Fundação Ipead (out/2026),",
+        "url": "https://diariodocomercio.com.br/economia/ipca-bh-cerveja-alimentacao/"
+      },
+      {
+        "label": "Segundo o IBGE,",
+        "url": "https://diariodocomercio.com.br/financas/previa-inflacao-bh-outubro/"
+      },
+      {
+        "label": "Na prática,"
+      }
+    ],
+    "recs": [
+      "Atualizar a ficha técnica dos pratos fixos e do prato do dia com os preços atuais dos insumos.",
+      "Montar o prato do dia em torno dos ingredientes que estão mais baratos na semana.",
+      "Preferir reajustes pequenos e planejados a um aumento grande de uma vez, sempre comunicando o valor do prato.",
+      "Usar o IPCA projetado pelo Focus (5,15% em 2026 e 5,12% em 2027) como premissa de custo no Estudo Financeiro."
+    ],
+    "leadSource": {
+      "label": "Segundo o IBGE (out/2026),",
+      "url": "https://centraldovarejo.com.br/?p=47576"
+    },
+    "fontes": [
+      {
+        "n": "Central do Varejo — IPCA de outubro de 2026",
+        "url": "https://centraldovarejo.com.br/?p=47576",
+        "d": "IPCA de 0,14% no mês, 4,10% no ano e 4,63% em 12 meses; alimentação no domicílio +1,31%."
+      },
+      {
+        "n": "Giro News — alimentação fora do lar no IPCA de outubro",
+        "url": "https://gironews.com/tag/alimentacai-fora-do-lar/",
+        "d": "Acumulado de jan–out/2026: fora do lar 4,57%, no domicílio 5,81%, alimentação e bebidas 5,46%."
+      },
+      {
+        "n": "Diário do Comércio — IPCA-BH (Fundação Ipead)",
+        "url": "https://diariodocomercio.com.br/economia/ipca-bh-cerveja-alimentacao/",
+        "d": "4,05% no ano e 4,60% em 12 meses em Belo Horizonte, até outubro de 2026."
+      },
+      {
+        "n": "Diário do Comércio — prévia da inflação na Grande BH",
+        "url": "https://diariodocomercio.com.br/financas/previa-inflacao-bh-outubro/",
+        "d": "IPCA-15 de outubro: 0,59% na RMBH, segunda maior alta entre 11 regiões."
+      }
+    ]
+  },
+  {
+    "id": "endividamento-bh",
+    "cat": "economia",
+    "tags": [
+      "economia",
+      "consumo",
+      "preco",
+      "fidelizacao",
+      "bh"
+    ],
+    "icon": "wallet",
+    "tint": "a",
+    "src": "CNC / Fecomércio MG",
+    "title": "Quase 9 em cada 10 famílias de BH estão endividadas",
+    "sub": "85,8% das famílias de Belo Horizonte têm dívidas, acima da média do Brasil (81,6%). Na capital, 63,4% estão com contas atrasadas.",
+    "viz": [
+      {
+        "type": "bars",
+        "title": "Famílias endividadas e com contas em atraso (outubro de 2026)",
+        "items": [
+          {
+            "l": "BH — endividadas",
+            "v": 85.8,
+            "hl": true
+          },
+          {
+            "l": "Brasil — endividadas",
+            "v": 81.6,
+            "gold": true
+          },
+          {
+            "l": "BH — com contas em atraso",
+            "v": 63.4,
+            "hl": true
+          },
+          {
+            "l": "Brasil — com contas em atraso",
+            "v": 29.3,
+            "gold": true
+          }
+        ],
+        "note": "Pesquisa de Endividamento e Inadimplência do Consumidor (Peic), da CNC; o recorte de BH é analisado pela Fecomércio MG."
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "n": "95,8%",
+            "l": "dos endividados de BH têm dívida no cartão de crédito"
+          },
+          {
+            "n": "35,4%",
+            "l": "da renda mensal vai para dívidas, em média, em BH"
+          },
+          {
+            "n": "44,8%",
+            "l": "dos endividados de BH comprometem mais da metade da renda"
+          }
+        ]
+      }
+    ],
+    "text": [
+      "no Brasil a inadimplência caiu para 29,3%, o menor nível do ano, mas sobe entre quem ganha até três salários mínimos (38,6%).",
+      "o cliente de BH chega ao almoço com o orçamento apertado e o cartão perto do limite. Ele não deixa de comer fora, mas fica mais sensível a preço, troca o prato completo pelo mais simples e corta extras. Manter quem já vem sai mais barato do que disputar cliente novo com desconto."
+    ],
+    "paragraphSources": [
+      {
+        "label": "De acordo com a CNC (out/2026),",
+        "url": "https://consumidormoderno.com.br/alivio-endividamento-base-piramide-cnc/"
+      },
+      {
+        "label": "Na prática,"
+      }
+    ],
+    "recs": [
+      "Manter uma opção de prato com preço de entrada para o cliente que está apertando o orçamento.",
+      "Evitar vender fiado ou deixar a conta pendurada, mesmo com clientes de confiança.",
+      "Preferir benefícios de fidelidade simples, como cartão de carimbos, a descontos para todos.",
+      "Ao testar reajuste de preço, comunicar o valor do prato antes de subir."
+    ],
+    "leadSource": {
+      "label": "Segundo a CNC e a Fecomércio MG (out/2026),",
+      "url": "https://www.em.com.br/economia/2026/11/7535156-endividamento-das-familias-de-bh-segue-nas-alturas.html"
+    },
+    "fontes": [
+      {
+        "n": "Estado de Minas — endividamento das famílias de BH (Peic/Fecomércio MG)",
+        "url": "https://www.em.com.br/economia/2026/11/7535156-endividamento-das-familias-de-bh-segue-nas-alturas.html",
+        "d": "Out/2026: 85,8% endividadas, 63,4% com contas em atraso, 35,4% da renda comprometida."
+      },
+      {
+        "n": "Consumidor Moderno — Peic nacional de outubro (CNC)",
+        "url": "https://consumidormoderno.com.br/alivio-endividamento-base-piramide-cnc/",
+        "d": "81,6% endividadas e 29,3% com contas em atraso no Brasil."
+      }
+    ]
+  },
+  {
+    "id": "pib-consumo",
+    "cat": "economia",
+    "tags": [
+      "economia",
+      "consumo",
+      "minas",
+      "financeiro"
+    ],
+    "icon": "trend",
+    "tint": "b",
+    "src": "IBGE / Fundação João Pinheiro",
+    "title": "O PIB cresce, mas as famílias consomem menos",
+    "sub": "o PIB cresceu 0,5% no 2º trimestre de 2026 e 2% em relação ao mesmo período de 2025. O impulso veio do agro; os serviços cresceram só 0,2% no trimestre.",
+    "viz": [
+      {
+        "type": "bars",
+        "title": "Crescimento no 2º trimestre de 2026, ante o 2º trimestre de 2025",
+        "items": [
+          {
+            "l": "Agropecuária",
+            "v": 85.0,
+            "txt": "+6,8%"
+          },
+          {
+            "l": "PIB do Brasil",
+            "v": 25.0,
+            "txt": "+2,0%",
+            "hl": true
+          },
+          {
+            "l": "Serviços",
+            "v": 18.8,
+            "txt": "+1,5%",
+            "gold": true
+          },
+          {
+            "l": "Consumo das famílias",
+            "v": 6.2,
+            "txt": "+0,5%"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "n": "−0,4%",
+            "l": "consumo das famílias no 2º trimestre, ante o 1º"
+          },
+          {
+            "n": "+3,9%",
+            "l": "PIB de Minas no 2º trimestre, ante o mesmo período de 2025"
+          },
+          {
+            "n": "1%",
+            "l": "crescimento do PIB esperado para 2027 (Focus)"
+          }
+        ]
+      }
+    ],
+    "text": [
+      "o consumo das famílias recuou 0,4% no 2º trimestre em relação ao 1º, enquanto o consumo do governo subiu.",
+      "o PIB de Minas cresceu 3,9% no 2º trimestre, puxado pela agropecuária (+19,1%).",
+      "o mercado espera crescimento de 1,70% em 2026 e de apenas 1% em 2027.",
+      "o crescimento recente vem do campo, não do bolso das famílias. Para um restaurante de bairro, o que pesa é o consumo local, e ele está mais fraco. 2027 tende a ser um ano de economia lenta, o que reforça a meta de previsibilidade antes de expansão."
+    ],
+    "paragraphSources": [
+      {
+        "label": "De acordo com o IBGE,",
+        "url": "https://tribunadosertao.com.br/geral/2026/09/01/971013-pib-cresce-05-no-2o-trimestre-ante-os-3-meses-anteriores-revela-ibge"
+      },
+      {
+        "label": "Segundo a Fundação João Pinheiro (set/2026),",
+        "url": "https://diariodocomercio.com.br/economia/pib-minas-gerais-cresce/"
+      },
+      {
+        "label": "Pelo Boletim Focus (23/11/2026),",
+        "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/"
+      },
+      {
+        "label": "Na prática,"
+      }
+    ],
+    "recs": [
+      "Planejar 2027 com demanda estável, sem contar com aumento natural do movimento.",
+      "Priorizar ações que dependem do próprio restaurante, como fidelização, avaliações e delivery.",
+      "No Estudo Financeiro, usar crescimento baixo no cenário realista e incluir queda de movimento no pessimista."
+    ],
+    "leadSource": {
+      "label": "Segundo o IBGE (set/2026),",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pib-do-brasil-cresce-05-no-segundo-trimestre-mostra-ibge"
+    },
+    "fontes": [
+      {
+        "n": "Agência Brasil — PIB do 2º trimestre de 2026",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pib-do-brasil-cresce-05-no-segundo-trimestre-mostra-ibge",
+        "d": "+0,5% ante o 1º trimestre e +2% ante o 2º trimestre de 2025."
+      },
+      {
+        "n": "Tribuna do Sertão — detalhamento do PIB (IBGE)",
+        "url": "https://tribunadosertao.com.br/geral/2026/09/01/971013-pib-cresce-05-no-2o-trimestre-ante-os-3-meses-anteriores-revela-ibge",
+        "d": "Agro +6,8%, serviços +1,5% (anual); consumo das famílias −0,4% no trimestre."
+      },
+      {
+        "n": "Diário do Comércio — PIB de Minas Gerais (FJP)",
+        "url": "https://diariodocomercio.com.br/economia/pib-minas-gerais-cresce/",
+        "d": "+3,9% no 2º trimestre de 2026, com agropecuária +19,1%."
+      },
+      {
+        "n": "Exame — Boletim Focus de 23/11/2026",
+        "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/",
+        "d": "PIB esperado: 1,70% (2026) e 1% (2027)."
+      }
+    ]
+  },
+  {
+    "id": "projecoes-focus",
+    "cat": "economia",
+    "tags": [
+      "economia",
+      "financeiro",
+      "inflacao",
+      "juros",
+      "aluguel"
+    ],
+    "icon": "chart",
+    "tint": "a",
+    "src": "Banco Central — Boletim Focus",
+    "title": "O que o mercado espera para a economia até 2029",
+    "sub": "a inflação deve ficar acima da meta em 2026 e 2027, os juros devem seguir altos em 2027 e o crescimento deve ser modesto até o fim da década.",
+    "viz": [
+      {
+        "type": "table",
+        "title": "Projeções do mercado (mediana)",
+        "head": [
+          "",
+          "2026",
+          "2027",
+          "2028",
+          "2029"
+        ],
+        "rows": [
+          [
+            "IPCA (inflação)",
+            "5,15%",
+            "5,12%",
+            "4,00%",
+            "4,00%"
+          ],
+          [
+            "Selic (fim do ano)",
+            "13,75%",
+            "13,00%",
+            "11,00%",
+            "10,50%"
+          ],
+          [
+            "PIB (crescimento)",
+            "1,70%",
+            "1,00%",
+            "1,71%",
+            "2,00%"
+          ],
+          [
+            "Dólar (fim do ano)",
+            "R$ 5,55",
+            "R$ 5,50",
+            "R$ 5,50",
+            "R$ 5,55"
+          ],
+          [
+            "IGP-M (aluguéis)",
+            "6,33%",
+            "4,52%",
+            "4,00%",
+            "3,94%"
+          ]
+        ],
+        "note": "Boletim Focus de 23/11/2026, com expectativas coletadas até 20/11. A meta de inflação é 3%, com tolerância até 4,5%."
+      }
+    ],
+    "text": [
+      "as projeções de inflação subiram e as de crescimento caíram. O IPCA esperado para 2027 passou de 5% para 5,12%, e o PIB, de 1,02% para 1%.",
+      "o cenário para os próximos dois anos é de custos subindo perto de 5% ao ano, crédito caro e economia crescendo pouco. O IGP-M, índice que costuma reajustar aluguéis, deve fechar 2026 em 6,33%, acima da inflação oficial. Como o aluguel do ponto deve subir com o tempo, vale conferir no contrato qual índice será usado."
+    ],
+    "paragraphSources": [
+      {
+        "label": "Na comparação com a semana anterior,",
+        "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/"
+      },
+      {
+        "label": "Na prática,"
+      }
+    ],
+    "recs": [
+      "Usar esta tabela como premissas do Estudo Financeiro, nos cenários otimista, realista e pessimista.",
+      "Confirmar no contrato de arrendamento o índice e a data de reajuste do aluguel.",
+      "Revisar as premissas a cada trimestre: o Focus é atualizado toda semana."
+    ],
+    "leadSource": {
+      "label": "Segundo o Boletim Focus do Banco Central (23/11/2026),",
+      "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/"
+    },
+    "fontes": [
+      {
+        "n": "Exame — Boletim Focus de 23/11/2026",
+        "url": "https://exame.com/economia/boletim-focus-mercado-eleva-projecao-para-o-ipca-a-515-dolar-sobe-para-r-555/",
+        "d": "Projeções de IPCA, Selic, PIB, câmbio e IGP-M para 2026 a 2029."
+      }
+    ]
+  },
+  {
+    "id": "salario-minimo-2027",
+    "cat": "politica",
+    "tags": [
+      "politica",
+      "rh",
+      "custos",
+      "consumo",
+      "financeiro"
+    ],
+    "icon": "pay",
+    "tint": "b",
+    "src": "Ministério da Fazenda — PLOA 2027",
+    "title": "Salário mínimo deve subir 7,4% em 2027",
+    "sub": "o piso nacional deve passar de R$ 1.621 para R$ 1.741 em janeiro de 2027, um aumento de R$ 120 por mês. O valor final sai em dezembro, depois da inflação de novembro.",
+    "viz": [
+      {
+        "type": "bars",
+        "title": "Salário mínimo nacional",
+        "items": [
+          {
+            "l": "2026 (vigente)",
+            "v": 90.1,
+            "txt": "R$ 1.621",
+            "gold": true
+          },
+          {
+            "l": "2027 (previsto no Orçamento)",
+            "v": 96.7,
+            "txt": "R$ 1.741",
+            "hl": true
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "items": [
+          {
+            "n": "+7,4%",
+            "l": "reajuste previsto para 2027"
+          },
+          {
+            "n": "R$ 120",
+            "l": "a mais por mês para quem ganha o piso"
+          },
+          {
+            "n": "2,3%",
+            "l": "de ganho real previsto, acima da inflação"
+          }
+        ]
+      }
+    ],
+    "text": [
+      "o reajuste soma a inflação medida pelo INPC até novembro ao crescimento do PIB de dois anos antes. Como o PIB cresceu 2,3% em 2025, esse ganho entra no cálculo de 2027.",
+      "o aumento mexe nos dois lados da conta. No custo, encarece a folha de quem ganha perto do piso, inclusive as contratações planejadas para fins de semana e delivery. Na receita, aumenta a renda de trabalhadores e aposentados que recebem o mínimo, parte do público que busca comida caseira a preço justo."
+    ],
+    "paragraphSources": [
+      {
+        "label": "De acordo com o Ministério da Fazenda,",
+        "url": "https://exame.com/economia/governo-anuncia-salario-minimo-de-r-1-741-para-2027/"
+      },
+      {
+        "label": "Na prática,"
+      }
+    ],
+    "recs": [
+      "Incluir o reajuste de 7,4% na projeção de folha de 2027, nas etapas de RH e Estudo Financeiro.",
+      "Confirmar o piso da convenção coletiva dos trabalhadores de bares e restaurantes de BH, que pode ser diferente do mínimo nacional.",
+      "Planejar o reajuste do cardápio para o início do ano, junto com a alta da folha.",
+      "Acompanhar o decreto de dezembro, que fixa o valor definitivo."
+    ],
+    "leadSource": {
+      "label": "Segundo o Ministério da Fazenda (ago/2026),",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/salario-minimo-devera-subir-para-r-1741-em-2027"
+    },
+    "fontes": [
+      {
+        "n": "Agência Brasil — salário mínimo deverá subir para R$ 1.741 em 2027",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/salario-minimo-devera-subir-para-r-1741-em-2027",
+        "d": "Valor previsto no PLOA 2027; definitivo após o INPC de novembro."
+      },
+      {
+        "n": "Exame — governo anuncia salário mínimo de R$ 1.741 para 2027",
+        "url": "https://exame.com/economia/governo-anuncia-salario-minimo-de-r-1-741-para-2027/",
+        "d": "Alta de R$ 120 (7,4%), ganho real de 2,3% e regra de cálculo (INPC + PIB de dois anos antes)."
+      }
+    ]
   }
 ];
 

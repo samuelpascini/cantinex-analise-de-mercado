@@ -34,7 +34,7 @@ Copie um objeto existente no array `ART` de `cards.js`, separe os objetos por v�
 }
 ```
 
-`cat` corresponde ao `id` de uma categoria existente em `CATS`. `tags` alimenta a recomendação. `paragraphSources` acompanha a ordem dos parágrafos em `text`. Use `viz: []` se o artigo não precisar de gráfico. Os tipos existentes de visualização são `bars`, `stats`, `split`, `waffle`, `rank` e `week`; copie um exemplo do próprio arquivo para manter a estrutura correta. Os links devem ser URLs reais. A lista `SOON` é para itens ainda não publicados; ao publicar, retire o respectivo objeto dela e adicione o artigo completo em `ART`.
+`cat` corresponde ao `id` de uma categoria existente em `CATS`. `tags` alimenta a recomendação. `paragraphSources` acompanha a ordem dos parágrafos em `text`. Use `viz: []` se o artigo não precisar de gráfico. Os tipos existentes de visualização são `bars`, `stats`, `split`, `waffle`, `rank`, `week` e `table` (tabela com `head` e `rows`, usada nas projeções do Focus); copie um exemplo do próprio arquivo para manter a estrutura correta. Os links devem ser URLs reais. A lista `SOON` é para itens ainda não publicados; ao publicar, retire o respectivo objeto dela e adicione o artigo completo em `ART`.
 
 ## Atualizar ou adicionar uma logo
 Salve a imagem em `assets/logos/`. Cadastre em `LOGOS`:

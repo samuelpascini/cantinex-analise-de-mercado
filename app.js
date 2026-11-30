@@ -17,7 +17,13 @@ const ICON = {
   talk: S(`<path d="M18 26h56v36H40l-14 12V62h-8z"/><path ${G} d="M84 46h18v32h-8v12L80 78H54V70"/>`),
   fire: S(`<path d="M60 104c-22 0-34-14-34-32 0-20 18-26 18-48 14 8 20 20 18 32 6-4 8-10 8-16 14 10 24 22 24 34 0 18-12 30-34 30z"/><path ${G} d="M60 104c-8 0-12-6-12-12 0-8 10-12 12-22 8 8 12 14 12 22 0 6-4 12-12 12z"/>`),
   coin: S(`<circle cx="60" cy="60" r="40"/><path ${G} d="M72 44c-4-4-8-5-12-5-8 0-12 4-12 9 0 12 24 8 24 21 0 6-6 10-12 10-5 0-10-2-14-6M60 32v8M60 80v8"/>`),
-  law: S(`<path d="M60 18v84M36 102h48M24 34h72"/><path ${G} d="M24 34l-12 30a12 12 0 0 0 24 0zM96 34l-12 30a12 12 0 0 0 24 0z"/>`)
+  law: S(`<path d="M60 18v84M36 102h48M24 34h72"/><path ${G} d="M24 34l-12 30a12 12 0 0 0 24 0zM96 34l-12 30a12 12 0 0 0 24 0z"/>`),
+  percent: S(`<circle cx="38" cy="38" r="12"/><circle cx="82" cy="82" r="12"/><path ${G} d="M90 28L30 92"/>`),
+  cart: S(`<path d="M14 24h14l12 52h52l10-36H34"/><circle cx="46" cy="94" r="7"/><circle cx="84" cy="94" r="7"/><path ${G} d="M70 20v24M60 34l10 10 10-10"/>`),
+  wallet: S(`<rect x="16" y="34" width="88" height="62" rx="10"/><path d="M28 34l50-18 8 18"/><rect ${G} x="72" y="54" width="32" height="22" rx="6"/><circle ${G} cx="84" cy="65" r="2"/>`),
+  trend: S(`<path d="M16 100h88M16 100V18"/><path ${G} d="M26 82l20-22 16 12 30-36"/><path ${G} d="M78 36h14v14"/>`),
+  chart: S(`<path d="M16 100h88"/><rect x="24" y="62" width="14" height="38" rx="3"/><rect x="48" y="44" width="14" height="56" rx="3"/><rect x="72" y="30" width="14" height="70" rx="3"/><path ${G} d="M22 40c20-6 40-16 74-28" stroke-dasharray="4 6"/>`),
+  pay: S(`<rect x="14" y="30" width="92" height="60" rx="10"/><circle ${G} cx="60" cy="60" r="14"/><path ${G} d="M60 52v16M55 56h8a4 4 0 0 1 0 8h-6"/><path d="M28 46v28M92 46v28"/>`)
 };
 
 const THEME_KEY='cantinex-tema-v1';
@@ -135,6 +141,9 @@ function vizHTML(v){
   if(v.type==='week'){
     const d=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
     return `<div class="viz"><h4>Dias que concentram mais pedidos</h4><div class="week">${d.map((x,k)=>`<div class="${v.hl.includes(k)?'hl':''}">${x}</div>`).join('')}</div></div>`;
+  }
+  if(v.type==='table'){
+    return `<div class="viz">${h}<div class="vtable-wrap"><table class="vtable"><thead><tr>${v.head.map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${v.rows.map(r=>`<tr>${r.map((c,k)=>k===0?`<th scope="row">${c}</th>`:`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${note}</div>`;
   }
   return '';
 }
