@@ -167,7 +167,7 @@ function renderArticle(a){
     <h1 id="r-title">${a.title}</h1>
     <p class="r-sub">${sourceLead(a)} ${a.sub}</p>
     ${a.viz.map(vizHTML).join('')}
-    ${a.text.map((t,i)=>`<p class="t">${citeInline(a.paragraphSources[i]||{label:"Na prática,"})} ${t}</p>`).join('')}
+    ${a.text.map((t,i)=>`${a.sectionHeadings?.[i]?`<h2 class="article-section">${a.sectionHeadings[i]}</h2>`:""}<p class="t">${citeInline(a.paragraphSources[i]||{label:"Na prática,"})} ${t}</p>`).join('')}
     <div class="box"><div class="box-h">O que isso muda para o restaurante</div>
       <div class="box-b"><ul>${a.recs.map(r=>`<li>${r}</li>`).join('')}</ul><p class="who">Recomendações da equipe IBMEX.</p></div></div>
     <div class="fontes"><h5>Fontes</h5><ol>${a.fontes.map(f=>`<li>${f.url?`<a href="${f.url}" target="_blank" rel="noopener noreferrer">${f.n}</a>`:f.n}. <span>${f.d}</span></li>`).join('')}</ol></div>

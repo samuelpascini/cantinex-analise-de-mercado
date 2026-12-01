@@ -117,6 +117,7 @@ button{font:inherit;color:inherit}
 .r-cat{font-size:.85rem;color:var(--muted)}
 .r-main h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08;letter-spacing:-.03em;font-weight:600;margin:10px 0 14px}
 .r-sub{font-size:1.15rem;color:var(--muted);margin:0 0 40px;max-width:52ch;line-height:1.5}
+.r-main .article-section{font-size:clamp(1.2rem,2.5vw,1.55rem);font-weight:600;line-height:1.35;letter-spacing:-.02em;margin:32px 0 14px;max-width:62ch}
 .r-main p.t{margin:0 0 18px;font-size:1.02rem;max-width:62ch}
 .viz{margin:8px 0 40px;padding:28px;border-radius:22px;background:var(--surface);border:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
 .viz h4{margin:0 0 20px;font-size:.9rem;font-weight:500;color:var(--muted)}
