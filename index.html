@@ -128,6 +128,8 @@ button{font:inherit;color:inherit}
 .r-cat{font-size:.85rem;color:var(--muted)}
 .r-main h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08;letter-spacing:-.03em;font-weight:600;margin:10px 0 14px}
 .r-sub{font-size:1.15rem;color:var(--muted);margin:0 0 40px;max-width:52ch;line-height:1.5}
+
+.r-main .article-list{margin:-8px 0 20px;padding-left:24px;max-width:62ch;font-size:1rem;line-height:1.65}.r-main .article-list li{margin:5px 0}.thumb .source-logo img[alt="Congresso Nacional"]{object-fit:contain;background:#008fc2}
 .r-main .article-section{font-size:clamp(1.2rem,2.5vw,1.55rem);font-weight:600;line-height:1.35;letter-spacing:-.02em;margin:32px 0 14px;max-width:62ch}
 .r-main p.t{margin:0 0 18px;font-size:1.02rem;max-width:62ch}
 .viz{margin:8px 0 40px;padding:28px;border-radius:22px;background:var(--surface);border:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
@@ -477,6 +479,10 @@ const LOGOS = {
   "Itatiaia": {
     "name": "Itatiaia",
     "url": "assets/logos/itatiaia.webp"
+  },
+  "Congresso Nacional": {
+    "name": "Congresso Nacional",
+    "url": "assets/logos/congresso-nacional.webp"
   }
 };
 
@@ -2078,7 +2084,7 @@ const ART = [
     ],
     "icon": "law",
     "tint": "b",
-    "src": "Abrasel / Congresso Nacional / STF",
+    "src": "Congresso Nacional / Abrasel / STF",
     "title": "Fim da escala 6x1: o que muda para quem contrata",
     "sub": "a Emenda Constitucional 141/2026 estabelece a redução gradual da jornada para 40 horas semanais e dois descansos remunerados, sem diminuição salarial. A primeira etapa começa em 16 de dezembro de 2026.",
     "leadSource": {
@@ -2086,7 +2092,7 @@ const ART = [
       "url": "https://www.camara.leg.br/noticias/1311742-congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-especial-para-agentes-de-saude"
     },
     "img": [
-      "Abrasel"
+      "Congresso Nacional"
     ],
     "viz": [
       {
@@ -2125,7 +2131,7 @@ const ART = [
         "title": "Indicadores para planejar a operação",
         "items": [
           {
-            "n": "94,3%",
+            "n": "94%",
             "l": "dos estabelecimentos pesquisados com empregados CLT usavam folga semanal única"
           },
           {
@@ -2145,85 +2151,63 @@ const ART = [
       }
     ],
     "text": [
-      "94,3% dos estabelecimentos pesquisados com empregados CLT tinham mensalistas com apenas uma folga semanal. Até a mudança constitucional, a jornada normal podia chegar a 44 horas por semana, e a escala de seis dias de trabalho por um de descanso era muito difundida no setor de alimentação.",
-      "a regra geral passa a prever dois dias de descanso remunerado por semana, um deles preferencialmente no domingo, e redução gradual do limite semanal de 44 para 40 horas, sem redução salarial. O limite normal diário permanece em oito horas, ressalvadas as compensações permitidas. O Senado aprovou a proposta em 14 de outubro, por 75 votos a 1, e o Congresso a promulgou em 16 de outubro.",
-      "a partir de 16/12/2026, a jornada máxima será de 42 horas e entrarão em vigor as duas folgas remuneradas. Em 16/12/2027, o limite semanal passará a 40 horas.",
-      "o divisor do salário-hora passa de 220 para 210 na jornada de 42 horas e para 200 na de 40 horas. Para um mesmo salário mensal originalmente calculado com divisor 220, a hora normal fica aproximadamente 4,8% mais cara na primeira etapa (220 ÷ 210) e 10% mais cara na etapa final (220 ÷ 200). A hora extra acompanha essa variação se o adicional percentual permanecer igual.",
-      "a liminar do ministro Flávio Dino manteve a transição após ações da CNC e da CNI. Na ausência de acordo coletivo até 15 de dezembro, permite distribuir as 42 horas em cinco dias de até 8h24 sem adicional pelos 24 minutos excedentes, durante a transição até dezembro de 2027. A decisão também prevê 90 dias para renegociar contrapartidas de instrumentos coletivos e admite definir a distribuição das folgas por negociação coletiva, preservando os dois descansos remunerados.",
-      "as ações foram encaminhadas ao plenário presencial do STF, ainda sem data de julgamento anunciada naquela ocasião. A liminar permanece como referência para a adaptação, e o início previsto da transição continua em 16 de dezembro.",
-      "o impacto imediato tende a ser pequeno: o funcionamento ocorre de segunda a sexta, apenas no almoço, com uma atendente registrada e folgas aos sábados e domingos. É necessário conferir com Pedro a jornada efetiva da funcionária. Se ela já cumpre os limites aplicáveis e tem os dois descansos, a mudança de dezembro pode não exigir ajuste de escala. Se trabalha acima de 42 horas (por exemplo, nove horas efetivas por dia em cinco dias somam 45 horas), será necessário adequar a jornada até 16 de dezembro de 2026, observando também os limites diários e a convenção coletiva.",
-      "Marilene pretende testar a abertura aos sábados ou domingos e o delivery de massas, inclusive à noite. A mesma atendente não deve simplesmente acumular novos turnos sobre os cinco dias atuais sem preservar os descansos e os limites legais. A expansão pode exigir contratação adicional ou revezamento planejado. As horas extras também podem ficar mais caras conforme a mudança do divisor, e não substituem os repousos obrigatórios.",
-      "manter a cobertura dos horários de restaurantes que abrem seis dias pode elevar em até 20% o custo com pessoal. Em novembro, a entidade também estimou reajustes superiores a 10% nos cardápios, incluindo pressões de fornecedores. São projeções setoriais de uma entidade empresarial, não aumentos já observados nem uma previsão específica para este restaurante.",
-      "a decisão de abrir em novos dias ou horários deve considerar o custo da equipe, e não somente a demanda. A etapa de Viabilidade de RH tratará de recrutamento, seleção, remuneração e organização da escala.",
-      "o salário mínimo previsto para janeiro é de R$ 1.741, alta nominal de 7,4%, ainda sujeita à definição final. Em dezembro de 2026 começa a transição da jornada de trabalho, e janeiro de 2027 concentra também mudanças tributárias.",
-      "as regras de CBS e IBS passam a produzir efeitos para o Simples Nacional em 2027. Como o restaurante já está no Simples, o contador deve conferir os campos e procedimentos de emissão fiscal aplicáveis à operação, sem necessidade de levantar novamente seu regime tributário.",
-      "a operação ainda mantém preços do ponto antigo e precisou de aportes da proprietária nos primeiros meses no novo espaço. Se os custos aumentarem sem ajustes na receita ou nas despesas, o caixa de janeiro poderá voltar a exigir aportes.",
-      "Levantar com o Pedro, ainda em dezembro, a jornada da atendente e os preços atuais dos insumos."
+      "Até 2026, a lei permitia jornadas de até 44 horas semanais, e a escala 6x1 (seis dias de trabalho para um de descanso) é a regra no setor de alimentação. <a class=\"source-inline\" href=\"https://cacoal.abrasel.com.br/noticias/noticias/fim-da-escala-6x1-vai-tirar-5-9-milhoes-de-horas-semanais-de-trabalho-de-bares-e-restaurantes/\" target=\"_blank\" rel=\"noopener noreferrer\">Segundo a Abrasel</a>, 94% dos bares e restaurantes com empregados registrados usam folga semanal única.",
+      "Em 16/10/2026, o Congresso promulgou a <a class=\"source-inline\" href=\"https://legis.senado.leg.br/norma/44184944/publicacao/44189027\" target=\"_blank\" rel=\"noopener noreferrer\">Emenda Constitucional 141</a>, aprovada no Senado por 75 votos a 1. Ela acaba com a escala 6x1, garante duas folgas remuneradas por semana e reduz a jornada máxima de 44 para 40 horas. O limite de 8 horas por dia continua, e o salário não pode ser reduzido.",
+      "A transição tem duas etapas:",
+      "Com menos horas pelo mesmo salário, cada hora fica mais cara. O <a class=\"source-inline\" href=\"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Decreto 13.173</a> mudou o cálculo do salário-hora de 220 para 200 horas, o que deixa a hora normal e a hora extra cerca de 10% mais caras (estimativa da equipe: 220 ÷ 200 = 1,10).",
+      "O tema ainda está no <a class=\"source-inline\" href=\"https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/\" target=\"_blank\" rel=\"noopener noreferrer\">STF</a>. Confederações empresariais pediram o adiamento, mas em 12/11 o ministro Flávio Dino manteve a data de 16/12. Ele autorizou ajustes na transição: jornadas de até 8h24 em cinco dias sem hora extra, 90 dias para renegociar acordos e folgas negociáveis em acordo coletivo. O julgamento final no plenário ainda não tem data, e até lá o calendário continua valendo.",
+      "O restaurante funciona de segunda a sexta, só no almoço, com uma atendente registrada, um formato que já se aproxima da escala 5x2. O ponto a verificar agora é a carga horária semanal dela. Até 42 horas, nada muda em dezembro. Acima disso (por exemplo, 9 horas por dia somam 45 horas), a escala precisa ser ajustada até 16/12. Esse dado precisa ser confirmado com o Pedro.",
+      "O impacto real aparece nos planos de crescimento: abrir aos sábados ou domingos e criar o delivery de massas, inclusive à noite. Com duas folgas obrigatórias, a mesma funcionária não pode cobrir esses turnos depois dos cinco dias de trabalho, e a hora extra ficou mais cara. Cada nova frente vai exigir contratação ou uma escala de revezamento.",
+      "<a class=\"source-inline\" href=\"https://go.abrasel.com.br/noticias/noticias/abrasel-lanca-guia-para-orientar-empresas-sobre-o-fim-da-escala-6x1261015061235/\" target=\"_blank\" rel=\"noopener noreferrer\">A Abrasel</a> estima que, para quem funciona seis dias por semana, o gasto com pessoal pode subir até 20%, e projeta alta de mais de 10% nos cardápios do setor. São estimativas da entidade, ainda não medidas na prática, mas mostram que a decisão de expandir precisa considerar o custo da equipe, e não só a demanda. Esse ponto liga a análise à etapa de Viabilidade de RH.",
+      "Janeiro de 2027 concentra três mudanças de custo:",
+      "Tudo isso chega a um restaurante que mantém os preços do ponto antigo e que precisou de aportes da proprietária nos primeiros meses no espaço novo. Sem ajustes, janeiro tende a exigir dinheiro do próprio bolso de novo.",
+      "As três frentes de ação são:",
+      "O próximo passo é levantar com o Pedro, ainda em dezembro, a jornada e o salário da atendente e os preços atuais dos insumos."
     ],
     "paragraphSources": [
       {
-        "label": "Segundo a Abrasel (out/2026),",
-        "url": "https://cacoal.abrasel.com.br/noticias/noticias/fim-da-escala-6x1-vai-tirar-5-9-milhoes-de-horas-semanais-de-trabalho-de-bares-e-restaurantes/"
+        "label": ""
       },
       {
-        "label": "De acordo com a Emenda Constitucional 141/2026,",
-        "url": "https://legis.senado.leg.br/norma/44184944/publicacao/44189027"
+        "label": ""
       },
       {
-        "label": "Conforme o calendário mantido pelo STF (12/11/2026),",
-        "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
+        "label": ""
       },
       {
-        "label": "Segundo o Decreto 13.173, de 19/11/2026,",
-        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm"
+        "label": ""
       },
       {
-        "label": "Segundo o STF (12/11/2026),",
-        "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/"
+        "label": ""
       },
       {
-        "label": "Conforme o andamento divulgado em 30/11/2026,",
-        "url": "https://revistasantacruz.com/familia/stf-ainda-nao-tem-data-para-retomar-julgamento-do-fim-da-6x1/"
+        "label": ""
       },
       {
-        "label": "Considerando a operação atual do restaurante,"
+        "label": ""
       },
       {
-        "label": "Para os planos de expansão,"
+        "label": ""
       },
       {
-        "label": "Segundo a Abrasel (out/2026),",
-        "url": "https://go.abrasel.com.br/noticias/noticias/abrasel-lanca-guia-para-orientar-empresas-sobre-o-fim-da-escala-6x1261015061235/"
+        "label": ""
       },
       {
-        "label": "Para o restaurante,"
+        "label": ""
       },
       {
-        "label": "Segundo o PLOA 2027,",
-        "url": "https://www12.senado.leg.br/noticias/materias/2026/09/08/consultorias-de-senado-e-camara-lancam-informativo-sobre-proposta-orcamentaria"
+        "label": ""
       },
       {
-        "label": "De acordo com a Receita Federal,",
-        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade"
-      },
-      {
-        "label": "Considerando a situação financeira do restaurante,"
-      },
-      {
-        "label": "Próximo passo:"
+        "label": ""
       }
     ],
     "sectionHeadings": {
       "0": "1. O fim da escala 6x1 já é lei",
-      "6": "2. Hoje o restaurante é pouco afetado, mas a expansão vai exigir planejamento de RH",
-      "10": "3. Ajustar preços, escala e caixa antes da virada do ano"
+      "5": "2. Hoje o restaurante é pouco afetado, mas a expansão vai exigir contratação",
+      "8": "3. Ajustar preços, escala e caixa antes da virada do ano"
     },
-    "recs": [
-      "Cardápio: calcular o reajuste considerando a folha de 2027, como parte da etapa de Preço.",
-      "Escala e RH: conferir e ajustar a jornada da atendente até 16 de dezembro, se necessário, e planejar contratação ou revezamento antes da abertura no fim de semana ou do turno de delivery.",
-      "Notas e insumos: atualizar o sistema emissor com o contador, conforme as obrigações do Simples Nacional, e registrar os preços atuais dos principais insumos para comparar com 2027.",
-      "Levantar com o Pedro, ainda em dezembro, a jornada da atendente e os preços atuais dos insumos."
-    ],
+    "recs": [],
     "fontes": [
       {
         "n": "Congresso Nacional — Emenda Constitucional 141/2026",
@@ -2285,7 +2269,24 @@ const ART = [
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade",
         "d": "Adequação à reforma tributária."
       }
-    ]
+    ],
+    "paragraphLists": {
+      "2": [
+        "<strong>16/12/2026:</strong> jornada máxima de 42 horas e duas folgas semanais, uma preferencialmente no domingo.",
+        "<strong>16/12/2027:</strong> jornada máxima de 40 horas."
+      ],
+      "8": [
+        "o novo salário mínimo, previsto em R$ 1.741 (alta de 7,4%);",
+        "a primeira etapa da reforma tributária, com novos campos de CBS e IBS na nota fiscal;",
+        "a nova jornada de trabalho, em vigor desde 16/12."
+      ],
+      "10": [
+        "<strong>Cardápio:</strong> calcular o reajuste já considerando a folha de 2027, na etapa de Preço.",
+        "<strong>Escala e RH:</strong> ajustar a jornada da atendente até 16/12, se necessário, e planejar a contratação antes de abrir no fim de semana ou criar o delivery.",
+        "<strong>Notas e insumos:</strong> atualizar o emissor de notas com o contador e registrar os preços atuais dos principais insumos para comparar em 2027."
+      ]
+    },
+    "sourcesSummary": "Câmara dos Deputados e Agência Senado (promulgação da EC 141, 16/10/2026); Campo Grande News, Conjur e TVT News (decisão de Flávio Dino e andamento no STF, novembro de 2026); Perfil News e Mix Vale (Decreto 13.173); Abrasel (impacto no setor); Exame e Metrópoles (salário mínimo de 2027); reunião de kick-off (operação do restaurante)."
   }
 ];
 
@@ -2462,10 +2463,10 @@ function renderArticle(a){
     <h1 id="r-title">${a.title}</h1>
     <p class="r-sub">${sourceLead(a)} ${a.sub}</p>
     ${a.viz.map(vizHTML).join('')}
-    ${a.text.map((t,i)=>`${a.sectionHeadings?.[i]?`<h2 class="article-section">${a.sectionHeadings[i]}</h2>`:""}<p class="t">${citeInline(a.paragraphSources[i]||{label:"Na prática,"})} ${t}</p>`).join('')}
-    <div class="box"><div class="box-h">O que isso muda para o restaurante</div>
-      <div class="box-b"><ul>${a.recs.map(r=>`<li>${r}</li>`).join('')}</ul><p class="who">Recomendações da equipe IBMEX.</p></div></div>
-    <div class="fontes"><h5>Fontes</h5><ol>${a.fontes.map(f=>`<li>${f.url?`<a href="${f.url}" target="_blank" rel="noopener noreferrer">${f.n}</a>`:f.n}. <span>${f.d}</span></li>`).join('')}</ol></div>
+    ${a.text.map((t,i)=>`${a.sectionHeadings?.[i]?`<h2 class="article-section">${a.sectionHeadings[i]}</h2>`:""}<p class="t">${a.paragraphSources[i]?.label=== ""?"":citeInline(a.paragraphSources[i]||{label:"Na prática,"})+" "}${t}</p>${a.paragraphLists?.[i]?`<ul class="article-list">${a.paragraphLists[i].map(item=>`<li>${item}</li>`).join("")}</ul>`:""}`).join('')}
+    ${a.recs.length?`<div class="box"><div class="box-h">O que isso muda para o restaurante</div>
+      <div class="box-b"><ul>${a.recs.map(r=>`<li>${r}</li>`).join('')}</ul><p class="who">Recomendações da equipe IBMEX.</p></div></div>`:""}
+    <div class="fontes"><h5>Fontes</h5>${a.sourcesSummary?`<p>${a.sourcesSummary}</p>`:""}<ol>${a.fontes.map(f=>`<li>${f.url?`<a href="${f.url}" target="_blank" rel="noopener noreferrer">${f.n}</a>`:f.n}. <span>${f.d}</span></li>`).join('')}</ol></div>
     <div class="next"><h5>Próxima leitura</h5>${cardHTML(next).replace('<a class="card','<a data-inner="1" class="card')}</div>`;
   document.getElementById('r-side').innerHTML=`<h5>Leia também</h5>${side.map(miniHTML).join('')}`;
   animateViz(document.getElementById('r-main'));
